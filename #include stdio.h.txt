@@ -1,0 +1,499 @@
+#include <stdio.h>
+
+int main()
+{
+    int x[7] = {10, 30, -70, 100, 40, 200, 50};
+    int max = x[0];
+    for (int i = 1; i < 7; i++)
+    {
+        if (x[i] > max)
+            max = x[i];
+    }
+    printf("%d", max);
+    return 0;
+}
+
+
+
+
+
+
+
+
+int main()
+{
+    int a[5], b[5], ab[5];
+
+    printf("enter the number:");
+    for (int i = 0; i < 5; i++)
+    {
+        scanf("%d", &a[i]);
+    }
+    printf("enter the number:");
+    for (int i = 0; i < 5; i++)
+
+    {
+        scanf("%d", &b[i]);
+    }
+    for (int i = 0; i < 5; i++)
+        
+    {
+        ab[i] = a[i] + b[i];
+    }
+
+    printf("Value od ab array:");
+    for (int i = 0; i < 5; i++)
+   {
+    printf("%d ", ab[i]);
+   }
+   return 0;
+   
+}
+
+<-------------->2d array
+#include <stdio.h>
+
+int main()
+{
+    int x[3][3], sum = 0;
+    printf("Enter the value ");
+    for (int i = 0; i < 3; i++)
+    {
+        for(int j = 0; j < 3; j++)
+        {
+
+            scanf("%d", &x[i][j]);
+        }
+    }
+
+    for (int i = 0; i < 3; i++)
+    {
+        for (int j = 0; j < 3; j++)
+        {
+            printf("%d", x[i][j]);
+            sum = sum + x[i][j];
+        }
+        printf("\n");
+    }
+    float ave = sum / 9.0;
+    printf("Average %f", ave);
+    return 0;
+        }
+
+        <-----------------> functoion:::::*************
+#include<stdio.h>
+
+void limon_pro(){
+
+    printf("Hello !! I am from inside of a  function ");
+}
+ int main()
+ {
+
+     limon_pro();
+
+     return 0;
+ }
+
+
+
+ <----------------------->>>>>output;
+ 
+     void limon(int x)
+     {
+         for (int i = 1; i <= x; i++)
+             if (x % i == 0)
+             {
+                 printf("%d\n", i);
+         }
+     }
+     
+     <---------------->function
+     loat pro(float a, float b){
+
+     return a - b;
+ }
+ float limon(float a, float b)
+ {
+     return a + b;
+ }
+ float liza(float a, float b)
+ {
+
+     return a * b;
+     
+ }
+ float koli(float a, float b)
+ {
+     return a / b;
+ }
+
+
+ 
+int main(){
+    float a, b;
+    printf("enter the value");
+    scanf("%f%f", &a, &b);
+    
+    float add_pro = pro(a, b);
+    float add_limon = limon(a, b);
+    float add_liza = liza(a, b);
+    float add_koli = koli(a, b);
+
+    printf("pro:%.2f \nlim0n:%.2f \nliza:%.2f \nkoli:%.2f", add_pro, add_limon, add_liza, add_koli);
+
+    return 0;
+ }
+
+
+<!---------------------------------------------->
+
+  printf("Name: Mr DON\n");
+    printf("Country : BAngladesh\n\n\n");
+    printf("Contact: mr don.@mycompany.com\n");
+
+
+
+
+
+    int main(){
+  int n;
+  printf("Enter the value :");
+  scanf("%d", &n);
+
+  for (int i = n; i >= 1; i--)
+  {
+    for (int j = 1; j <=n-i; j++)
+    {
+      printf(" ");
+    }
+    for (int o = 1; o <= i; o++)
+    {
+      printf("%d", o);
+    }
+    printf("\n");
+  }
+
+  Ans:
+12345
+ 1234
+  123
+   12
+    1
+
+<------------------------------>
+int main(){
+  int n;
+  printf("Enter the value :");
+  scanf("%d", &n);
+
+  for (int i = n; i >= 0; i--)
+  {
+    for (int j = 1; j <= i ; j++)
+    {
+      printf(" ");
+    }
+    for (int k = 0; k <= n-i; k++)
+    {
+      printf("* ");
+    }
+      printf("\n");
+  }
+
+  for (int i = n; i >= 1; i--)
+  {
+    for (int j = 0; j <= n - i; j++)
+    {
+      printf(" ");
+    }
+    for (int k = 1; k <= i; k++)
+    {
+      printf("* ");
+    }
+    printf("\n");
+  }
+
+    return 0;
+  }
+
+Ans:
+     *          
+    * *
+   * * *
+  * * * *
+ * * * * *
+* * * * * *
+ * * * * *
+  * * * *
+   * * *
+    * *
+     *
+
+     int main(){
+  int n;
+  printf("Enter the value :");
+  scanf("%d", &n);
+  for (int i = 1; i <= n; i++)
+  {
+    for (int j = i * i; j <= i * i; j++)
+    {
+      printf("%d ", j);
+    }
+  }
+
+    return 0;
+  }
+
+  Ans:1 4 9 16 25 36 49 64 81 100 121 144 169 196 225 256 289 324 361 400 441 484 529 576 625
+<---------------------------<
+#include <stdio.h>
+#include<math.h>
+
+int main()
+{
+  int x, y;
+  scanf("%d%d", &x, &y);
+  int sun = pow(x, y);
+  printf("%d", sun);
+
+  int sum = sqrt(x);
+  printf("%d", sum);
+  return 0;
+}
+
+aikhane power and squer ar man ber kora hoise 
+
+
+
+         <--------Jva script))))---------->
+
+
+          <script>
+
+  var firstName, lastName;
+
+  firstName=prompt ("Enter Your Name: " );
+
+  lastName=prompt("Enter Your last Name: " );
+
+ var Full_name=firstName + lastName;
+
+ document.write(Full_name  + "<br><br><b>");
+ document.write(Full_name.length+ "<br>" );
+ document.write(Full_name.toUpperCase() + "<br>" );
+
+
+
+
+   </script>
+
+*********************************************)))))
+   var num1 = prompt('Enter the value: ');
+
+ num1 = parseInt(num1);
+
+  num = (num1 - 32)*5/9;
+ document.write("C=" + num + "<br>");
+
+
+<<<<<<<<<<<<<<<Function>>>>>>>>>>>>>>>>))
+
+function add(call){
+        var max = call[0];
+        for(var i = 1;i<=call.length; i++)
+        {
+            if(call[i]>max)
+            {
+                max = call[i];
+            }
+        }
+            return max;
+    }
+   
+    var call = [50, 0, 45, 13, 96];
+        var pro_coder = add(call);
+        document.write(pro_coder);
+
+        ()))))))))))))))))))))
+
+
+        <div id="div">
+
+         </div>
+
+    <script>
+        var mad = document.createElement("p");
+        var Text = document.createTextNode("Whats going on there");
+       var opp = mad.appendChild(Text);
+
+       var don = document.getElementById("div");
+       don.appendChild(opp);
+
+       <--------------0000)))))))))))) imger change korara jonno program and functionb )))))
+       
+ <button onclick="call()" class="next">Previous</button>
+   <img height="300" width="400" src="yuvraj.png">
+    <button onclick="callMe()" class="previous">Next</button>
+
+    <script>
+  var photo = ["yuvraj.png","yuvraj.jpg","lio.jpg"];
+       imgTag = document.querySelector("img")
+       con = 0;
+    function  callMe(){
+        con++;
+      if(con >= photo.length){
+        con=0;
+        imgTag.src=photo[con];
+      } 
+      else{
+        imgTag.src=photo[con];
+      }  
+    } 
+    function  call(){
+        con--;
+ if(con < 0){
+        con = photo.length - 1;
+        imgTag.src=photo[con];
+      } 
+      else{
+        imgTag.src = photo[con];
+    }
+
+  }
+
+  ))))))))))))))
+    for(var i=0; i<3; i++){
+  var num = document.querySelectorAll(".class")[i];
+num.addEventListener("click", function(){
+  var Text = this.innerHTML;
+var tv = document.querySelector("p");
+tv.innerHTML = Text +  " this is";
+});
+    }
+
+    ))))))))))))))))))))
+     <button class="class a">a</button>
+  <button class="class b">b</button>
+  <button class="class c">c</button>
+  <script>
+  
+for (var i=0;i<3;i++){
+  var num = document.querySelectorAll(".class")[i];
+ var pro =  num.addEventListener("click", function(){
+  var text = this.innerHTML;
+  limon(text);
+ control(text);
+
+  })
+
+
+
+}
+
+function limon(text){
+
+switch(text){
+case "a":
+      var audio = new Audio("stomps-and-claps-percussion-and-rhythm-141190 (1).mp3");
+     audio.play();
+      break;
+case "b":
+      var audio = new Audio("stomps-and-claps-percussion-and-rhythm-141190.mp3");
+     audio.play();
+        break;
+case "c":
+      var audio = new Audio("stomps-and-claps-percussion-and-rhythm-141190 (1).mp3");
+     audio.play();
+
+      break;
+}
+}
+
+
+function  control(text){
+var moon = document.querySelector("."+text);
+moon.classList.add("kon");
+
+setTimeout(function(){
+  moon.classList.remove("kon");
+}, 300)
+  }
+
+)))))))))))))))))))))))))))))))))) FORM theke  value songgroho korar jonno jaja
+korte hove tar program likha hoya se;;;;;;;
+
+
+
+
+<form>
+  <div>
+    <label for="Name">
+      Name:
+      <input type="name" id="name" size="30" required minlength="4" maxlength="8">
+    </label>
+  </div>
+  <div>
+    <label for="Email">
+      Email:
+      <input type="email" id="email" size="30" required minlength="4">
+    </label>
+  </div>
+  <div>
+    <label fo="Password">
+      password:
+      <input type="password" id="password" name="password" size="26">
+    </label><br>
+    <div>
+     <label fo="">
+      <input type="submit" id="submit">
+    </label>
+    </div>
+</form>
+
+  <script>
+ var form = document.querySelector("form");
+ var Name = form.querySelector("div #name");
+ var Email = form.querySelector("div #email");
+ var password = form.querySelector("div #password");
+
+form.addEventListener("submit", local)
+
+
+function local(e){
+  e.preventDefault();
+  var personInfo = {
+    Name: Name.value,
+    Email:  Email.value,
+    password:password.value,
+  };
+  console.log(personInfo);
+
+Name.value = "";
+Email.value = "";
+password.value = "";
+
+}
+
+)))))))))))))))
+function num(){
+let h1 = document.createElement("h1");
+var text;
+var name = prompt("Enter your name:");
+
+
+
+if(name==null || name=="")
+{
+text = "not name found" 
+}else{
+ text = name;
+}
+
+var textNote = document.createTextNote(text);
+h1.appendChild( textNote );
+document.body.appendChild(h1);
+
+
+};
+
+num();
